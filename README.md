@@ -2,6 +2,8 @@
 
 🌗 AI-powered code review using [Kimi](https://kimi.moonshot.cn/) (Moonshot AI)
 
+中文说明：基于 Kimi 的 GitHub Action，提供自动代码审查与问答能力。
+
 ## Architecture
 
 ```
